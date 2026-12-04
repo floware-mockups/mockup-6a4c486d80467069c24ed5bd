@@ -139,6 +139,13 @@
           {
             "column": 5,
             "when": "equals",
+            "value": "Da verificare",
+            "tone": "red",
+            "label": "Da verificare"
+          },
+          {
+            "column": 5,
+            "when": "equals",
             "value": "Accolta",
             "tone": "success",
             "label": "Utilizzo consentito"
@@ -158,9 +165,17 @@
               "kind": "date"
             }
           }
+        ],
+        "laneOrder": [
+          "Da verificare",
+          "Sovrapposizione",
+          "Senza sovrapposizioni",
+          "Confermata"
         ]
       },
-      "chartColumn": 5
+      "chartColumn": 5,
+      "view": "kanban",
+      "statusColumn": 5
     },
     {
       "id": "calendario-palestra",
@@ -274,6 +289,34 @@
       "behavior": {
         "v": 1,
         "rowRules": [
+          {
+            "column": 3,
+            "when": "equals",
+            "value": "Riva Arti Marziali",
+            "tone": "orange",
+            "label": "Riva Arti Marziali"
+          },
+          {
+            "column": 3,
+            "when": "equals",
+            "value": "Nubi Volley",
+            "tone": "green",
+            "label": "Nubi Volley"
+          },
+          {
+            "column": 3,
+            "when": "equals",
+            "value": "Vela Verticale",
+            "tone": "purple",
+            "label": "Vela Verticale"
+          },
+          {
+            "column": 3,
+            "when": "equals",
+            "value": "Lumo Basket",
+            "tone": "blue",
+            "label": "Lumo Basket"
+          },
           {
             "column": 5,
             "when": "equals",
@@ -398,6 +441,9 @@
     "palette": "prugna",
     "fonts": "editoriale"
   },
+  "colors": {
+    "title": "blue"
+  },
   "custom": [
     {
       "name": "PrecedenzePalestra",
@@ -422,6 +468,14 @@
       "role": "cell",
       "pageId": "richieste-palestra",
       "column": "Richiedente"
+    },
+    {
+      "name": "LegendaSquadre",
+      "title": "Colori delle squadre",
+      "description": "Legenda dei colori delle squadre, coerente con le regole della colonna Richiedente.",
+      "role": "section",
+      "pageId": "calendario-palestra",
+      "position": "top"
     }
   ]
 }
