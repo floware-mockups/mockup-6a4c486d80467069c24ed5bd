@@ -417,19 +417,11 @@
     },
     {
       "name": "DocumentiRichiesta",
-      "title": "Convenzione e comunicazioni",
-      "description": "Bozze consultabili e modificabili per ogni richiesta, con verifica delle fasce nel calendario.",
+      "title": "Documenti e calcolo tariffa",
+      "description": "Calcola la tariffa della singola richiesta e prepara bozze consultabili e modificabili.",
       "role": "cell",
       "pageId": "richieste-palestra",
       "column": "Richiedente"
-    },
-    {
-      "name": "CalcoloTariffaPalestra",
-      "title": "Calcolo automatico della tariffa",
-      "description": "Aggiorna la tariffa delle richieste in base alla durata della fascia oraria.",
-      "role": "section",
-      "pageId": "richieste-palestra",
-      "position": "top"
     }
   ]
 }
