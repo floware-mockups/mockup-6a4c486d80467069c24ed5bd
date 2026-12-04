@@ -403,6 +403,14 @@
       "role": "section",
       "pageId": "calendario-palestra",
       "position": "top"
+    },
+    {
+      "name": "DocumentiRichiesta",
+      "title": "Convenzione e comunicazioni",
+      "description": "Bozze consultabili e modificabili per ogni richiesta, con verifica delle fasce nel calendario.",
+      "role": "cell",
+      "pageId": "richieste-palestra",
+      "column": "Richiedente"
     }
   ]
 }
