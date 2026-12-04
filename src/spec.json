@@ -395,6 +395,14 @@
       "role": "section",
       "pageId": "richieste-palestra",
       "position": "top"
+    },
+    {
+      "name": "TortaTipiUso",
+      "title": "Distribuzione degli utilizzi",
+      "description": "Diagramma a torta aggiornato dai dati del calendario, raggruppati per Tipo uso.",
+      "role": "section",
+      "pageId": "calendario-palestra",
+      "position": "top"
     }
   ]
 }
