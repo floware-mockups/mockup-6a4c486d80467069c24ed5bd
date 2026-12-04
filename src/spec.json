@@ -27,7 +27,9 @@
         "Data",
         "Ora",
         "Tipo uso",
-        "Stato"
+        "Stato",
+        "Palestra",
+        "Presentazione"
       ],
       "rows": [
         [
@@ -36,7 +38,9 @@
           "12/09/2026",
           "17:00–19:00",
           "Allenamento",
-          "Da verificare"
+          "Da verificare",
+          "Palestra comunale",
+          "2026-08-01"
         ],
         [
           "Vela Verticale",
@@ -44,7 +48,9 @@
           "12/09/2026",
           "18:00–20:00",
           "Allenamento",
-          "Sovrapposizione"
+          "Sovrapposizione",
+          "Palestra comunale",
+          "2026-08-03"
         ],
         [
           "Nubi Volley",
@@ -52,7 +58,9 @@
           "13/09/2026",
           "16:00–18:00",
           "Allenamento",
-          "Da verificare"
+          "Da verificare",
+          "Palestra comunale",
+          "2026-08-04"
         ],
         [
           "Riva Arti Marziali",
@@ -60,7 +68,9 @@
           "13/09/2026",
           "18:00–20:00",
           "Allenamento",
-          "Confermata"
+          "Confermata",
+          "Palestra comunale",
+          "2026-08-05"
         ],
         [
           "Lumo Basket",
@@ -68,7 +78,9 @@
           "14/09/2026",
           "19:00–21:00",
           "Gara",
-          "Da verificare"
+          "Da verificare",
+          "Palestra comunale",
+          "2026-08-06"
         ],
         [
           "Vela Verticale",
@@ -76,7 +88,9 @@
           "15/09/2026",
           "17:00–19:00",
           "Evento",
-          "Confermata"
+          "Confermata",
+          "Palestra comunale",
+          "2026-08-07"
         ],
         [
           "Nubi Volley",
@@ -84,7 +98,9 @@
           "16/09/2026",
           "18:00–20:00",
           "Allenamento",
-          "Confermata"
+          "Confermata",
+          "Palestra comunale",
+          "2026-08-08"
         ],
         [
           "Riva Arti Marziali",
@@ -92,7 +108,9 @@
           "17/09/2026",
           "19:00–21:00",
           "Allenamento",
-          "Senza sovrapposizioni"
+          "Senza sovrapposizioni",
+          "Palestra comunale",
+          "2026-08-09"
         ]
       ],
       "form": [
@@ -101,8 +119,37 @@
         "Data",
         "Ora",
         "Tipo uso",
-        "Stato"
-      ]
+        "Stato",
+        "Palestra",
+        "Presentazione"
+      ],
+      "behavior": {
+        "v": 1,
+        "rowRules": [
+          {
+            "column": 5,
+            "when": "equals",
+            "value": "Accolta",
+            "tone": "success",
+            "label": "Utilizzo consentito"
+          },
+          {
+            "column": 5,
+            "when": "equals",
+            "value": "Non accolta",
+            "tone": "danger",
+            "label": "Non può allenarsi"
+          }
+        ],
+        "fields": [
+          {
+            "column": 7,
+            "validation": {
+              "kind": "date"
+            }
+          }
+        ]
+      }
     },
     {
       "id": "calendario-palestra",
@@ -128,7 +175,8 @@
         "Attività",
         "Richiedente",
         "Tipo uso",
-        "Esito verifica"
+        "Esito verifica",
+        "Palestra"
       ],
       "rows": [
         [
@@ -137,7 +185,8 @@
           "Basket",
           "Lumo Basket",
           "Allenamento",
-          "Assegnata"
+          "Assegnata",
+          "Palestra comunale"
         ],
         [
           "12/09/2026",
@@ -145,7 +194,8 @@
           "Arrampicata",
           "Vela Verticale",
           "Allenamento",
-          "Conflitto orario"
+          "Conflitto orario",
+          "Palestra comunale"
         ],
         [
           "13/09/2026",
@@ -153,7 +203,8 @@
           "Volley",
           "Nubi Volley",
           "Allenamento",
-          "In verifica"
+          "In verifica",
+          "Palestra comunale"
         ],
         [
           "13/09/2026",
@@ -161,7 +212,8 @@
           "Arti marziali",
           "Riva Arti Marziali",
           "Allenamento",
-          "Assegnata"
+          "Assegnata",
+          "Palestra comunale"
         ],
         [
           "14/09/2026",
@@ -169,7 +221,8 @@
           "Basket",
           "Lumo Basket",
           "Gara",
-          "In verifica"
+          "In verifica",
+          "Palestra comunale"
         ],
         [
           "15/09/2026",
@@ -177,7 +230,8 @@
           "Arrampicata",
           "Vela Verticale",
           "Evento",
-          "Assegnata"
+          "Assegnata",
+          "Palestra comunale"
         ],
         [
           "16/09/2026",
@@ -185,7 +239,8 @@
           "Volley",
           "Nubi Volley",
           "Allenamento",
-          "Assegnata"
+          "Assegnata",
+          "Palestra comunale"
         ],
         [
           "17/09/2026",
@@ -193,7 +248,8 @@
           "Arti marziali",
           "Riva Arti Marziali",
           "Allenamento",
-          "Assegnata"
+          "Assegnata",
+          "Palestra comunale"
         ]
       ],
       "form": [
@@ -203,7 +259,26 @@
         "Richiedente",
         "Tipo uso",
         "Esito verifica"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "rowRules": [
+          {
+            "column": 5,
+            "when": "equals",
+            "value": "Assegnata",
+            "tone": "success",
+            "label": "Utilizzo consentito"
+          },
+          {
+            "column": 5,
+            "when": "equals",
+            "value": "Non assegnata",
+            "tone": "danger",
+            "label": "Utilizzo non consentito"
+          }
+        ]
+      }
     },
     {
       "id": "convenzioni",
@@ -311,5 +386,15 @@
   "theme": {
     "palette": "prugna",
     "fonts": "editoriale"
-  }
+  },
+  "custom": [
+    {
+      "name": "PrecedenzePalestra",
+      "title": "Precedenze e comunicazioni",
+      "description": "Verifica gli intervalli sovrapposti e prepara le comunicazioni di mancata assegnazione.",
+      "role": "section",
+      "pageId": "richieste-palestra",
+      "position": "top"
+    }
+  ]
 }
