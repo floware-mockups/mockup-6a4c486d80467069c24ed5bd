@@ -29,7 +29,8 @@
         "Tipo uso",
         "Stato",
         "Palestra",
-        "Presentazione"
+        "Presentazione",
+        "Tariffa da pagare"
       ],
       "rows": [
         [
@@ -40,7 +41,8 @@
           "Allenamento",
           "Da verificare",
           "Palestra comunale",
-          "2026-08-01"
+          "2026-08-01",
+          "—"
         ],
         [
           "Vela Verticale",
@@ -50,7 +52,8 @@
           "Allenamento",
           "Sovrapposizione",
           "Palestra comunale",
-          "2026-08-03"
+          "2026-08-03",
+          "—"
         ],
         [
           "Nubi Volley",
@@ -60,7 +63,8 @@
           "Allenamento",
           "Da verificare",
           "Palestra comunale",
-          "2026-08-04"
+          "2026-08-04",
+          "—"
         ],
         [
           "Riva Arti Marziali",
@@ -70,7 +74,8 @@
           "Allenamento",
           "Confermata",
           "Palestra comunale",
-          "2026-08-05"
+          "2026-08-05",
+          "—"
         ],
         [
           "Lumo Basket",
@@ -80,7 +85,8 @@
           "Gara",
           "Da verificare",
           "Palestra comunale",
-          "2026-08-06"
+          "2026-08-06",
+          "—"
         ],
         [
           "Vela Verticale",
@@ -90,7 +96,8 @@
           "Evento",
           "Confermata",
           "Palestra comunale",
-          "2026-08-07"
+          "2026-08-07",
+          "—"
         ],
         [
           "Nubi Volley",
@@ -100,7 +107,8 @@
           "Allenamento",
           "Confermata",
           "Palestra comunale",
-          "2026-08-08"
+          "2026-08-08",
+          "—"
         ],
         [
           "Riva Arti Marziali",
@@ -110,7 +118,8 @@
           "Allenamento",
           "Senza sovrapposizioni",
           "Palestra comunale",
-          "2026-08-09"
+          "2026-08-09",
+          "—"
         ]
       ],
       "form": [
@@ -121,7 +130,8 @@
         "Tipo uso",
         "Stato",
         "Palestra",
-        "Presentazione"
+        "Presentazione",
+        "Tariffa da pagare"
       ],
       "behavior": {
         "v": 1,
@@ -149,7 +159,8 @@
             }
           }
         ]
-      }
+      },
+      "chartColumn": 5
     },
     {
       "id": "calendario-palestra",
@@ -411,6 +422,14 @@
       "role": "cell",
       "pageId": "richieste-palestra",
       "column": "Richiedente"
+    },
+    {
+      "name": "CalcoloTariffaPalestra",
+      "title": "Calcolo automatico della tariffa",
+      "description": "Aggiorna la tariffa delle richieste in base alla durata della fascia oraria.",
+      "role": "section",
+      "pageId": "richieste-palestra",
+      "position": "top"
     }
   ]
 }
