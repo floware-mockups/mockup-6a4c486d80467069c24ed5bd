@@ -1,0 +1,315 @@
+{
+  "title": "Gestione delle richieste e del calendario palestra",
+  "description": "Sportello comunale per raccogliere richieste di utilizzo della palestra multidisciplinare, verificare le sovrapposizioni e predisporre convenzioni per allenamenti, gare ed eventi.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste-palestra",
+      "title": "Richieste di utilizzo",
+      "description": "Richieste per basket, arrampicata, volley e arti marziali, con date e fasce orarie da coordinare.",
+      "metrics": [
+        {
+          "label": "Richieste ricevute",
+          "value": "8"
+        },
+        {
+          "label": "Da verificare",
+          "value": "3"
+        },
+        {
+          "label": "Senza sovrapposizioni",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Richiedente",
+        "Attività",
+        "Data",
+        "Ora",
+        "Tipo uso",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Lumo Basket",
+          "Basket",
+          "12/09/2026",
+          "17:00–19:00",
+          "Allenamento",
+          "Da verificare"
+        ],
+        [
+          "Vela Verticale",
+          "Arrampicata",
+          "12/09/2026",
+          "18:00–20:00",
+          "Allenamento",
+          "Sovrapposizione"
+        ],
+        [
+          "Nubi Volley",
+          "Volley",
+          "13/09/2026",
+          "16:00–18:00",
+          "Allenamento",
+          "Da verificare"
+        ],
+        [
+          "Riva Arti Marziali",
+          "Arti marziali",
+          "13/09/2026",
+          "18:00–20:00",
+          "Allenamento",
+          "Confermata"
+        ],
+        [
+          "Lumo Basket",
+          "Basket",
+          "14/09/2026",
+          "19:00–21:00",
+          "Gara",
+          "Da verificare"
+        ],
+        [
+          "Vela Verticale",
+          "Arrampicata",
+          "15/09/2026",
+          "17:00–19:00",
+          "Evento",
+          "Confermata"
+        ],
+        [
+          "Nubi Volley",
+          "Volley",
+          "16/09/2026",
+          "18:00–20:00",
+          "Allenamento",
+          "Confermata"
+        ],
+        [
+          "Riva Arti Marziali",
+          "Arti marziali",
+          "17/09/2026",
+          "19:00–21:00",
+          "Allenamento",
+          "Senza sovrapposizioni"
+        ]
+      ],
+      "form": [
+        "Richiedente",
+        "Attività",
+        "Data",
+        "Ora",
+        "Tipo uso",
+        "Stato"
+      ]
+    },
+    {
+      "id": "calendario-palestra",
+      "title": "Calendario condiviso",
+      "description": "Riepilogo delle assegnazioni e delle fasce orarie per individuare conflitti tra attività.",
+      "metrics": [
+        {
+          "label": "Fasce occupate",
+          "value": "6"
+        },
+        {
+          "label": "Conflitti rilevati",
+          "value": "1"
+        },
+        {
+          "label": "Fasce libere",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Attività",
+        "Richiedente",
+        "Tipo uso",
+        "Esito verifica"
+      ],
+      "rows": [
+        [
+          "12/09/2026",
+          "17:00–19:00",
+          "Basket",
+          "Lumo Basket",
+          "Allenamento",
+          "Assegnata"
+        ],
+        [
+          "12/09/2026",
+          "18:00–20:00",
+          "Arrampicata",
+          "Vela Verticale",
+          "Allenamento",
+          "Conflitto orario"
+        ],
+        [
+          "13/09/2026",
+          "16:00–18:00",
+          "Volley",
+          "Nubi Volley",
+          "Allenamento",
+          "In verifica"
+        ],
+        [
+          "13/09/2026",
+          "18:00–20:00",
+          "Arti marziali",
+          "Riva Arti Marziali",
+          "Allenamento",
+          "Assegnata"
+        ],
+        [
+          "14/09/2026",
+          "19:00–21:00",
+          "Basket",
+          "Lumo Basket",
+          "Gara",
+          "In verifica"
+        ],
+        [
+          "15/09/2026",
+          "17:00–19:00",
+          "Arrampicata",
+          "Vela Verticale",
+          "Evento",
+          "Assegnata"
+        ],
+        [
+          "16/09/2026",
+          "18:00–20:00",
+          "Volley",
+          "Nubi Volley",
+          "Allenamento",
+          "Assegnata"
+        ],
+        [
+          "17/09/2026",
+          "19:00–21:00",
+          "Arti marziali",
+          "Riva Arti Marziali",
+          "Allenamento",
+          "Assegnata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Attività",
+        "Richiedente",
+        "Tipo uso",
+        "Esito verifica"
+      ]
+    },
+    {
+      "id": "convenzioni",
+      "title": "Convenzioni da predisporre",
+      "description": "Stato delle convenzioni tipo collegate alle richieste accolte e ai relativi periodi di utilizzo.",
+      "metrics": [
+        {
+          "label": "Da predisporre",
+          "value": "3"
+        },
+        {
+          "label": "In revisione",
+          "value": "2"
+        },
+        {
+          "label": "Pronte",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Richiedente",
+        "Attività",
+        "Data",
+        "Periodo",
+        "Referente organizzazione",
+        "Stato convenzione"
+      ],
+      "rows": [
+        [
+          "Lumo Basket",
+          "Basket",
+          "12/09/2026",
+          "Settembre–dicembre",
+          "Vela Nodi",
+          "In revisione"
+        ],
+        [
+          "Vela Verticale",
+          "Arrampicata",
+          "15/09/2026",
+          "Settembre–novembre",
+          "Nubi Querce",
+          "Pronta"
+        ],
+        [
+          "Nubi Volley",
+          "Volley",
+          "16/09/2026",
+          "Settembre–dicembre",
+          "Lumo Rami",
+          "Da predisporre"
+        ],
+        [
+          "Riva Arti Marziali",
+          "Arti marziali",
+          "13/09/2026",
+          "Settembre–dicembre",
+          "Vela Sassi",
+          "Pronta"
+        ],
+        [
+          "Lumo Basket",
+          "Basket",
+          "14/09/2026",
+          "Settembre",
+          "Nubi Querce",
+          "Da predisporre"
+        ],
+        [
+          "Vela Verticale",
+          "Arrampicata",
+          "18/09/2026",
+          "Settembre–ottobre",
+          "Lumo Rami",
+          "In revisione"
+        ],
+        [
+          "Nubi Volley",
+          "Volley",
+          "20/09/2026",
+          "Settembre–novembre",
+          "Vela Nodi",
+          "Pronta"
+        ],
+        [
+          "Riva Arti Marziali",
+          "Arti marziali",
+          "22/09/2026",
+          "Settembre–dicembre",
+          "Nubi Sassi",
+          "Da predisporre"
+        ]
+      ],
+      "form": [
+        "Richiedente",
+        "Attività",
+        "Data",
+        "Periodo",
+        "Referente organizzazione",
+        "Stato convenzione"
+      ]
+    }
+  ],
+  "layout": "agenda",
+  "theme": {
+    "palette": "prugna",
+    "fonts": "editoriale"
+  }
+}
